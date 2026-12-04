@@ -13,7 +13,7 @@
     top: -39px; /* Move the element 39 pixels up */
     left: 92%; /* Move the element 92% to the right */
     cursor: pointer; /* Change cursor to pointer on hover */
-    font-size: 17px; /* Set font size */
+    font-size: 17px; Set font size
 }
 
 /* Styles for the grid layout of the signup form */

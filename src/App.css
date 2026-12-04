@@ -40,3 +40,17 @@
 .read-the-docs {
   color: #888;
 }
+
+.doctorbg form label,
+.popup-content form label,
+form label {
+  color: #212529 !important;
+}
+
+.doctorbg form input,
+.popup-content form input,
+form input {
+  background-color: #ffffff !important;
+  color: #212529 !important;
+  border: 1px solid #cccccc !important;
+}

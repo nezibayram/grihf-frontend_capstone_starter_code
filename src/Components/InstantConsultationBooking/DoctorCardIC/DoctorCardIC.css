@@ -117,8 +117,12 @@
 .doctorbg{
   -webkit-scrollbar {
     display: none;
+      color: #212529 !important;
 }
 
+.doctorbg label {
+  color: #212529 !important;
+}
 
 
 }
@@ -158,6 +162,7 @@ label {
   display: block;
   font-weight: bold;
   margin-bottom: 8px;
+
 }
 
 input,
@@ -167,6 +172,7 @@ textarea {
   border: 1px solid #ccc;
   border-radius: 4px;
   font-size: 16px;
+    color: #212529 !important;
 }
 
 button {
