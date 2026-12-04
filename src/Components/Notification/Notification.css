@@ -1,0 +1,26 @@
+.appointment-card {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #2196f3; /* Blau wie im Sample Screenshot */
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  min-width: 280px;
+  font-family: Arial, sans-serif;
+}
+
+.appointment-card__title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.appointment-card__message {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}

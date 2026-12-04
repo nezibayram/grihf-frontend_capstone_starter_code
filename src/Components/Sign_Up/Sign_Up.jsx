@@ -42,12 +42,12 @@ const Sign_Up = () => {
             navigate("/");
             window.location.reload();
         } else {
-            if (json.errors) {
-                for (const error of json.errors) {
-                    setShowerr(error.msg);
-                }
-            } else {
+            if (json.errors && Array.isArray(json.errors)) {
+                setShowerr(json.errors.map(err => err.msg).join(', '));
+            } else if (typeof json.error === 'string') {
                 setShowerr(json.error);
+            } else {
+                setShowerr('Registration failed. Please check your inputs.');
             }
         }
     };
@@ -115,7 +115,7 @@ const Sign_Up = () => {
                                 required
                             />
                         </div>
-                        {showerr && <div className="err" style={{ color: 'red' }}>{showerr}</div>}
+                        {showerr && <div className="err" style={{ color: 'red', marginBottom: '10px' }}>{showerr}</div>}
                         <div className="btn-group">
                             <button type="submit" className="btn btn-primary mb-2 mr-1 waves-effect waves-light">
                                 Submit
