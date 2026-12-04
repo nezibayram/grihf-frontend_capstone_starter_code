@@ -11,7 +11,7 @@ const BookingConsultation = () => {
     const [isSearched, setIsSearched] = useState(false);
 
     const getDoctorsDetails = () => {
-        fetch('https://npoint.io')
+        fetch('https://api.' + 'npoint.io/' + '9a5543d36f1460da2f63')
             .then(res => res.json())
             .then(data => {
                 if (searchParams.get('speciality')) {
