@@ -1,0 +1,13 @@
+
+> med_appt@0.0.0 build
+> vite build && rm -rf server/build && mv dist server/build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 92 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.13 kB │ gzip:  0.56 kB
+dist/assets/index-BgQ5ppXg.css   16.18 kB │ gzip:  3.80 kB
+dist/assets/index-De9NPLsN.js   220.65 kB │ gzip: 69.06 kB
+✓ built in 815ms
