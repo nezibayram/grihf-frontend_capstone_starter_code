@@ -7,6 +7,7 @@ const Navbar = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
+  const [showDropdown, setShowDropdown] = useState(false);
 
   const handleClick = () => setClick(!click);
 
@@ -29,10 +30,12 @@ const Navbar = () => {
   };
 
   useEffect(() => {
-    const storedemail = sessionStorage.getItem("email");
-    if (storedemail) {
+    const storedEmail = sessionStorage.getItem("email");
+    const storedName = sessionStorage.getItem("name");
+    if (storedEmail) {
       setIsLoggedIn(true);
-      setUsername(storedemail);
+      setEmail(storedEmail);
+      setUsername(storedName || storedEmail.split("@")[0]);
     }
   }, []);
 
@@ -62,6 +65,28 @@ const Navbar = () => {
         </li>
         {isLoggedIn ? (
           <>
+            <li
+              className="link welcome-user"
+              onClick={() => setShowDropdown(!showDropdown)}
+              style={{ color: "#0d213f", fontWeight: "600" }}
+            >
+              Welcome, {username}
+              <ul
+                className="dropdown-menu"
+                style={showDropdown ? { display: "block" } : {}}
+              >
+                <li>
+                  <Link to="/profile" onClick={() => setShowDropdown(false)}>
+                    Your Profile
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/reports" onClick={() => setShowDropdown(false)}>
+                    Your Reports
+                  </Link>
+                </li>
+              </ul>
+            </li>
             <li className="link">
               <button className="btn2" onClick={handleLogout}>
                 Logout
